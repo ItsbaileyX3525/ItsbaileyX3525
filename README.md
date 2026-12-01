@@ -1,9 +1,9 @@
 # Hi, I'm Bailey!
 
-I enjoy not much really some things are fun for a bit but they lose their appeal.
+I plan to enjoy life a LOT more on the 12-15th and from then onwards
 
 ## Things i'm in to rn
 
-- Grinding for the pirate shop access token (kinda)
+- GTA 6 (or just the development process... I'm not sure yet)
 
 Thx 4 reading, bye
